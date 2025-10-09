@@ -97,7 +97,7 @@ graph TB
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/PhD-Hunter.git
+   git clone https://github.com/you27-mohamed/phd_hunter.git
    cd PhD-Hunter
    ```
 
@@ -121,7 +121,7 @@ graph TB
 
 **Run the main application**:
 ```bash
-python phd_seeker.py
+python phd_hunter.py
 ```
 
 **Or use as a package**:
